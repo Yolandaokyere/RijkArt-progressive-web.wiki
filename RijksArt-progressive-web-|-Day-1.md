@@ -27,6 +27,14 @@ Ik merk al gauw dat ik heel wat node-modulen krijg bij het downloaden van de pac
 ![2022-03-21 (24)](https://user-images.githubusercontent.com/97689634/159375585-318729ee-22a2-4759-8e6e-b97609d75c29.png)
 ![2022-03-21 (25)](https://user-images.githubusercontent.com/97689634/159376407-90d91a34-52d7-49a4-b69c-13de6af9137a.png)
 
+Met de date-fns module kan ik de datum bij jaar-maand-dag en tijd loggen. Deze kan ik ook toevoegen aan package.json met **npm i nodemon --D**.
+In de packackage start = node index, dev = nodemon index. Om package oftewel project op te starten hoef ik nu enkel alleen **npm run dev** in de terminal in te voeren. 
+![2022-03-22](https://user-images.githubusercontent.com/97689634/159377905-22953dbf-53f7-48fb-8666-7a0aee3f5698.png)
+![2022-03-22 (1)](https://user-images.githubusercontent.com/97689634/159378110-7d5fcaa0-78f9-4b80-9f59-bbcb0d6dee24.png)
+![2022-03-22 (2)](https://user-images.githubusercontent.com/97689634/159378794-0cb941ea-eb53-40f4-a4f9-11b2f6c9a0ca.png)
+
+## Creating scripts
+**npm i uuid** om id te renderen. Deze heb ik gedownload in mijn package. Deze is handige om errors ect te catchen.
 
 ## Sources
 https://www.youtube.com/watch?v=sJ7nDNNpOMA

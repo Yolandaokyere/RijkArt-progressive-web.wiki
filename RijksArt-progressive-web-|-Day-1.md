@@ -14,4 +14,6 @@ Nu zie ik wijzigen die ik maak als ik de HTML page reload. 'Yolanda' >> 'Yolanda
 ![2022-03-21 (16)](https://user-images.githubusercontent.com/97689634/159279082-ccb06ee4-a3fc-486c-b445-77998a0236be.png)
 ![2022-03-21 (17)](https://user-images.githubusercontent.com/97689634/159279347-922ab8d6-8182-421f-9647-83db100be845.png)
 
+## Sources
+https://www.youtube.com/watch?v=sJ7nDNNpOMA
 

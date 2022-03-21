@@ -18,6 +18,17 @@ Nu zie ik wijzigen die ik maak als ik de HTML page reload. 'Yolanda' >> 'Yolanda
 Met behulp van een tutorial heb ik mijn index.html kunnen renderen in Node.js. Het script. Deze ziet er als volgt uit:
 ![2022-03-21 (18)](https://user-images.githubusercontent.com/97689634/159338276-4c213886-55b6-4d98-ad4d-dc3eb213dbe2.png)
 
+## Creating a Node package.json 
+**npm init -y** installeert een json package. 'y' skipt de vragen die kan later ingevuld worden. 
+In de package.json file worden alle gegevens van de website verwerkt. Deze package wil ik doorzetten naar Github.
+Ook heb ik **npm i date-fns** geinstaleerd. Dat geeft een package **dependencies**.
+Ik merk al gauw dat ik heel wat node-modulen krijg bij het downloaden van de packages. Om ervoor te zorgen dat deze niet meegenomen worden naar Github voeg ik een **.gitignore** file toe met daarin de node_modules om deze buiten beschouwen te laten bij het fetchen naar Github.  
+![2022-03-21 (22)](https://user-images.githubusercontent.com/97689634/159374235-866cd276-5404-4f90-b0ad-15883815da5c.png)
+![2022-03-21 (24)](https://user-images.githubusercontent.com/97689634/159375585-318729ee-22a2-4759-8e6e-b97609d75c29.png)
+![2022-03-21 (25)](https://user-images.githubusercontent.com/97689634/159376407-90d91a34-52d7-49a4-b69c-13de6af9137a.png)
+
+
 ## Sources
 https://www.youtube.com/watch?v=sJ7nDNNpOMA
+https://www.youtube.com/watch?v=oGO_-DWTmKA
 

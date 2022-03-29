@@ -12,6 +12,7 @@ Errors opgelost door mijn images te converteren met een manifest-generator naar 
 ![2022-03-29 (13)](https://user-images.githubusercontent.com/97689634/160650215-996c9f02-4650-4a3b-9b98-339e45d0dab6.png)
 ![2022-03-29 (14)](https://user-images.githubusercontent.com/97689634/160650397-db012fa5-135e-4695-a4a7-bd3f993a3a32.png)
 ![ezgif com-gif-maker (3)](https://user-images.githubusercontent.com/97689634/160651425-7dea9107-1a9c-419b-a770-7f4c96f3b3f0.gif)
+https://web.dev/add-manifest/
 
  
 
@@ -20,3 +21,6 @@ Errors opgelost door mijn images te converteren met een manifest-generator naar 
 # Resources
 https://multi-programming.com/blog/how-to-create-a-web-app-manifest
 https://www.simicart.com/manifest-generator.html/
+https://developer.mozilla.org/en-US/docs/Web/Manifest
+https://www.awwwards.com/PWA-ebook/en
+https://web.dev/add-manifest/

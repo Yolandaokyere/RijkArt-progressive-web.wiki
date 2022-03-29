@@ -19,8 +19,8 @@ https://web.dev/add-manifest/
 
 
 # Resources
-https://multi-programming.com/blog/how-to-create-a-web-app-manifest
-https://www.simicart.com/manifest-generator.html/
-https://developer.mozilla.org/en-US/docs/Web/Manifest
-https://www.awwwards.com/PWA-ebook/en
-https://web.dev/add-manifest/
+* https://multi-programming.com/blog/how-to-create-a-web-app-manifest
+* https://www.simicart.com/manifest-generator.html/
+* https://developer.mozilla.org/en-US/docs/Web/Manifest
+* https://www.awwwards.com/PWA-ebook/en
+* https://web.dev/add-manifest/

@@ -1,1 +1,1 @@
-Welcome to the RijkArt-progressive-web wiki!
+Welcome to the ArtLibrary-progressive-web wiki!

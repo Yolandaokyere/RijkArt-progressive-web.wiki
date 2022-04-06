@@ -34,9 +34,11 @@ Registratie ongedaan maken en de pagina opnieuw verversen geeft:
 * De nieuwe cache-file versie 3 kan niet worden opgehaald. Deze geeft een 304 melding wat deels goed is (foto 2 + 3)
 * De cache-fetch methode moet ik zodanig aanpassen dat deze nieuwe informatie ophaalt en weergeeft vanuit de cache-file.
 * Er worden verschillende versies van de cache-files weergeven. Ook moet ik een methode gebruiken om **oude cache te vervangen met nieuwe**. 
-![2022-04-06 (30)](https://user-images.githubusercontent.com/97689634/162046933-97ae0053-9e6a-45d2-ba73-b8182032861e.png)
-![2022-04-06 (27)](https://user-images.githubusercontent.com/97689634/162047400-4c50c182-2214-4dcc-ba4d-4b67a1805ca3.png)
-![2022-04-06 (32)](https://user-images.githubusercontent.com/97689634/162049009-92fa91c5-56e9-48e5-a3ed-fea6f98aa36d.png)
+* Het goede is dat de browser offline weergeven kan worden met de eerder opgehaalde cach, versie 2. (foto 4)
+1. ![2022-04-06 (30)](https://user-images.githubusercontent.com/97689634/162046933-97ae0053-9e6a-45d2-ba73-b8182032861e.png)
+1. ![2022-04-06 (27)](https://user-images.githubusercontent.com/97689634/162047400-4c50c182-2214-4dcc-ba4d-4b67a1805ca3.png)
+1. ![2022-04-06 (32)](https://user-images.githubusercontent.com/97689634/162049009-92fa91c5-56e9-48e5-a3ed-fea6f98aa36d.png)
+1. ![2022-04-06 (33)](https://user-images.githubusercontent.com/97689634/162052297-24044897-7ce6-4bc6-9616-7d3cff69975c.png)
 
 # Resources 
 * https://pwa-workshop.js.org/2-service-worker/#introduction-to-web-workers

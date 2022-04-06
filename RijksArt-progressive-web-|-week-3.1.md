@@ -20,12 +20,23 @@ Registratie ongedaan maken en de pagina opnieuw verversen geeft:
 
 # Cashen
 * Vervolgens moeten de pages geschreven worden naar een cashefile om gebruik te maken van de offline-opties van serviceWorker. 
-* Hiervoor heb ik een **cashe-API** nodig.(foto 1)
+* Hierbij maak ik gebruik van de **cashe-api** (foto 1 + 2)
 * De pages die ik wil meenemen naar de opslag zitten in de 'casheAssets'
-* Dit cashe gebeuren moet tijdens de installatie van de cashe-worker. Deze istallatie kan snel klaar zijn daarom heb ik de functie 'waitUntil' in de cashe functie geplaats zodat, de cashe-worker past stopt als het cashen voldaan is.
-![2022-04-06 (7)](https://user-images.githubusercontent.com/97689634/161908356-14fe4ddf-df27-49f0-b7d9-4134f5515f46.png)
-![2022-04-06 (8)](https://user-images.githubusercontent.com/97689634/161908792-c65ae37b-2aeb-44f2-b88b-5d5126aad262.png)
+* Dit cashe gebeuren moet tijdens de installatie van de cashe-worker. Deze istallatie kan snel klaar zijn daarom heb ik de functie 'waitUntil' in de cashe functie geplaats zodat, de cashe-worker past stopt als het cashen voldaan is.(foto 3)
+1. ![2022-04-06 (7)](https://user-images.githubusercontent.com/97689634/161908356-14fe4ddf-df27-49f0-b7d9-4134f5515f46.png)
+1. ![2022-04-06 (8)](https://user-images.githubusercontent.com/97689634/161908792-c65ae37b-2aeb-44f2-b88b-5d5126aad262.png)
+1. ![2022-04-06 (31)](https://user-images.githubusercontent.com/97689634/162048229-dc6aebdd-de43-4013-a9f5-00462b193035.png)
 
+# Foutmeldingen
+* '**cashes is not defined**' dit omdat ik in de code '**cashes**' noteer i.p.v. '**caches**'
+* Ooit is er een succesvolle cache-fetch methode geschreven. Deze cache wordt nu elke keer door de browser gebruikt bij het herladen van de pagina.
+* De browser haalt geen nieuwe data meer op maar maakt gebruikt van cache-file versie 2. (foto 1)
+* De nieuwe cache-file versie 3 kan niet worden opgehaald. Deze geeft een 304 melding wat deels goed is (foto 2 + 3)
+* De cache-fetch methode moet ik zodanig aanpassen dat deze nieuwe informatie ophaalt en weergeeft vanuit de cache-file.
+* Er worden verschillende versies van de cache-files weergeven. Ook moet ik een methode gebruiken om **oude cache te vervangen met nieuwe**. 
+![2022-04-06 (30)](https://user-images.githubusercontent.com/97689634/162046933-97ae0053-9e6a-45d2-ba73-b8182032861e.png)
+![2022-04-06 (27)](https://user-images.githubusercontent.com/97689634/162047400-4c50c182-2214-4dcc-ba4d-4b67a1805ca3.png)
+![2022-04-06 (32)](https://user-images.githubusercontent.com/97689634/162049009-92fa91c5-56e9-48e5-a3ed-fea6f98aa36d.png)
 
 # Resources 
 * https://pwa-workshop.js.org/2-service-worker/#introduction-to-web-workers
